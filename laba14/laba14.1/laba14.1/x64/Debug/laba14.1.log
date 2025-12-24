@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\лабы\оаип\laba14\laba14.1\laba14.1\main.cpp(6,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\лабы\оаип\laba14\laba14.1\laba14.1\main.cpp(8,13): warning C4101: m: неиспользованная локальная переменная
+  laba14.1.vcxproj -> C:\лабы\оаип\laba14\laba14.1\x64\Debug\laba14.1.exe

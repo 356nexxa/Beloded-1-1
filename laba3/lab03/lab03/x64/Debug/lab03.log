@@ -1,0 +1,5 @@
+﻿  main.cpp
+C:\лабы\оаип\laba3\lab03\lab03\main.cpp(5,25): warning C4305: инициализация: усечение из "double" в "float"
+C:\лабы\оаип\laba3\lab03\lab03\main.cpp(5,34): warning C4305: инициализация: усечение из "double" в "float"
+C:\лабы\оаип\laba3\lab03\lab03\main.cpp(7,10): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  lab03.vcxproj -> C:\лабы\оаип\laba3\lab03\x64\Debug\lab03.exe

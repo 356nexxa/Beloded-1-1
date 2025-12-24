@@ -1,0 +1,5 @@
+﻿  laba 6.4.cpp
+C:\лабы\оаип\laba6\laba6.3\laba 6.4\laba 6.4.cpp(9,19): warning C4305: инициализация: усечение из "double" в "float"
+C:\лабы\оаип\laba6\laba6.3\laba 6.4\laba 6.4.cpp(10,7): warning C4305: =: усечение из "double" в "float"
+C:\лабы\оаип\laba6\laba6.3\laba 6.4\laba 6.4.cpp(20,9): warning C4305: +=: усечение из "double" в "float"
+  laba 6.4.vcxproj -> C:\лабы\оаип\laba6\laba6.3\x64\Debug\laba 6.4.exe

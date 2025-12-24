@@ -1,0 +1,4 @@
+﻿  laba 6.3.cpp
+C:\лабы\оаип\laba6\laba6.2\laba 6.3\laba 6.3.cpp(7,6): warning C4305: =: усечение из "double" в "float"
+C:\лабы\оаип\laba6\laba6.2\laba 6.3\laba 6.3.cpp(16,8): warning C4305: +=: усечение из "double" в "float"
+  laba 6.3.vcxproj -> C:\лабы\оаип\laba6\laba6.2\x64\Debug\laba 6.3.exe

@@ -1,0 +1,5 @@
+﻿  maiin.cpp
+C:\лабы\оаип\laba3\laba03\laba03\maiin.cpp(5,23): warning C4305: инициализация: усечение из "double" в "float"
+C:\лабы\оаип\laba3\laba03\laba03\maiin.cpp(5,33): warning C4305: инициализация: усечение из "double" в "float"
+C:\лабы\оаип\laba3\laba03\laba03\maiin.cpp(7,26): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  laba03.vcxproj -> C:\лабы\оаип\laba3\laba03\x64\Debug\laba3 var2.exe

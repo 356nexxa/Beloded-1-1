@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\лабы\оаип\laba13\laba13.1\laba13.1\laba13.1\main.cpp(13,16): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  laba13.1.vcxproj -> C:\лабы\оаип\laba13\laba13.1\laba13.1\x64\Debug\laba13.1.exe

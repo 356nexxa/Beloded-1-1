@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\лабы\оаип\laba3\dop1\dop1\main.cpp(5,23): warning C4305: инициализация: усечение из "double" в "float"
+C:\лабы\оаип\laba3\dop1\dop1\main.cpp(5,33): warning C4305: инициализация: усечение из "double" в "float"
+  dop1.vcxproj -> C:\лабы\оаип\laba3\dop1\x64\Debug\dop1.exe

@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\лабы\оаип\laba15\laba15.1\laba15.1\main.cpp(8,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  laba15.1.vcxproj -> C:\лабы\оаип\laba15\laba15.1\x64\Debug\laba15.1.exe

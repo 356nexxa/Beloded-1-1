@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u043B\u0430\u0431\u044B\\\u043E\u0430\u0438\u043F\\laba4\\dopi\\dop1\\dop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{016AC670-3010-4462-83DB-C9607B1AFA4C}|dop\\dop.csproj|c:\\\u043B\u0430\u0431\u044B\\\u043E\u0430\u0438\u043F\\laba4\\dopi\\dop1\\dop\\dop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{016AC670-3010-4462-83DB-C9607B1AFA4C}|dop\\dop.csproj|solutionrelative:dop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u043B\u0430\u0431\u044B\\\u043E\u0430\u0438\u043F\\laba4\\dopi\\dop1\\dop\\dop\\Program.cs",
+              "RelativeDocumentMoniker": "dop\\Program.cs",
+              "ToolTip": "C:\\\u043B\u0430\u0431\u044B\\\u043E\u0430\u0438\u043F\\laba4\\dopi\\dop1\\dop\\dop\\Program.cs",
+              "RelativeToolTip": "dop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T22:14:41.425Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

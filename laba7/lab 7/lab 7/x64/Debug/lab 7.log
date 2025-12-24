@@ -1,0 +1,6 @@
+﻿  lab 7.cpp
+C:\лабы\оаип\laba7\lab 7\lab 7\lab 7.cpp(6,6): warning C4305: =: усечение из "double" в "float"
+C:\лабы\оаип\laba7\lab 7\lab 7\lab 7.cpp(6,19): warning C4305: =: усечение из "double" в "float"
+C:\лабы\оаип\laba7\lab 7\lab 7\lab 7.cpp(19,10): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\лабы\оаип\laba7\lab 7\lab 7\lab 7.cpp(24,8): warning C4305: +=: усечение из "double" в "float"
+  lab 7.vcxproj -> C:\лабы\оаип\laba7\lab 7\x64\Debug\lab 7.exe

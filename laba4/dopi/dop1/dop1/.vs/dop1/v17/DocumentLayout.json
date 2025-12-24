@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u043B\u0430\u0431\u044B\\\u043E\u0430\u0438\u043F\\laba4\\dopi\\dop1\\dop1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57A45531-694B-4A48-873A-487D55A6B659}|dop1\\dop1.vcxproj|C:\\\u043B\u0430\u0431\u044B\\\u043E\u0430\u0438\u043F\\laba4\\dopi\\dop1\\dop1\\dop1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{57A45531-694B-4A48-873A-487D55A6B659}|dop1\\dop1.vcxproj|solutionrelative:dop1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\\u043B\u0430\u0431\u044B\\\u043E\u0430\u0438\u043F\\laba4\\dopi\\dop1\\dop1\\dop1\\main.cpp",
+              "RelativeDocumentMoniker": "dop1\\main.cpp",
+              "ToolTip": "C:\\\u043B\u0430\u0431\u044B\\\u043E\u0430\u0438\u043F\\laba4\\dopi\\dop1\\dop1\\dop1\\main.cpp",
+              "RelativeToolTip": "dop1\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T22:16:28.719Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

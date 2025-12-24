@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\лабы\оаип\laba10\laba10\laba10\main.cpp(10,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  laba10.vcxproj -> C:\лабы\оаип\laba10\laba10\x64\Debug\laba10.exe
